@@ -1,0 +1,31 @@
+input {
+  height: 40px;
+  width: 200px;
+  padding: 5px 10px;       /* extra: spacing inside input */
+  border: 1px solid #ccc;  /* extra: light border */
+  border-radius: 6px;      /* extra: rounded corners */
+  font-size: 16px;         /* better readability */
+}
+
+.button{
+  background-color: rgb(85, 123, 246); /* nice blue background */
+  color: white;                        /* text visible */
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.3s ease;    /* hover effect */
+}
+
+.button:hover {
+  background-color: rgb(65, 103, 226); /* darker on hover */
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;     /* spacing between children */
+  margin: 10px; /* optional outer spacing */
+}

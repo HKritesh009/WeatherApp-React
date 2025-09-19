@@ -1,0 +1,90 @@
+.cardbox {
+  position: relative;
+  border-radius: 20px; 
+  padding: 25px; 
+  background: linear-gradient(135deg, rgba(0, 102, 255, 0.8), rgba(0, 204, 255, 0.6));
+  backdrop-filter: blur(12px);   /* glassmorphism */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  font-size: 1rem;
+  color: white;
+  width: 360px;
+  height: 420px;
+  margin: 30px auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cardbox:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.cardbox::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #ffdd57, #ff6b6b, #4facfe, #43e97b);
+  background-size: 400% 400%;
+  animation: borderGlow 8s ease infinite;
+  z-index: -1;
+}
+
+@keyframes borderGlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.cardbox p {
+  margin: 5px 0;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.temp {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 15px;
+  color: #ffdd57;
+  text-shadow: 0px 0px 8px rgba(255, 221, 87, 0.8);
+}
+
+/* Add icons styling (if you add weather icons later) */
+.condition-icon {
+  font-size: 3rem;
+  margin: 10px 0;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+
+@media (max-width: 480px) {
+  .cardbox {
+    width: 95%;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 15px;
+  }
+
+  .temp {
+    font-size: 1.4rem;
+  }
+
+  .cardbox p {
+    font-size: 0.95rem;
+  }
+}
